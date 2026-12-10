@@ -103,6 +103,9 @@ As we collected our data, we refined and clarified our definitions for each of o
 ––––––––––––––––––––
 
 Additional cleaning involved addressing small details to remove inconsistencies. This included replacing semicolons with commas, standardizing capitalization, and removing double spaces. Cleaning these details allowed us to create reliable charts using Python. Lastly, we reviewed each link to ensure all remained active after our initial data collection. Links that were dead or led to error pages were re-pasted or edited during the data cleaning period.
+
+––––––––––––––––––––
+
 Related Publications
 Federer, L. M., Belter, C. W., Joubert, D. J., Livinski, A., Lu, Y.-L., Snyders, L. N., & Thompson, H. (2018). Data Sharing in PLOS ONE: An Analysis Of Data Availability Statements. PLOS ONE, 13(5), e0194768. https://doi.org/10.1371/journal.pone.0194768 
 
