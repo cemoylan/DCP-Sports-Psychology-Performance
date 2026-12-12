@@ -111,6 +111,8 @@ Related Publications
 
 Federer, L. M., Belter, C. W., Joubert, D. J., Livinski, A., Lu, Y.-L., Snyders, L. N., & Thompson, H. (2018). Data Sharing in PLOS ONE: An Analysis Of Data Availability Statements. PLOS ONE, 13(5), e0194768. https://doi.org/10.1371/journal.pone.0194768 
 
+Moylan, Claire, and Eric Frawley. “Performance in Sports Psychology.” Data set. Zenodo, December 2026. https://doi.org/10.5281/zenodo.25110367. 
+
 ––––––––––––––––––––
 
 Rights and Reuse
